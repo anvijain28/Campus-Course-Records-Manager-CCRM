@@ -1,0 +1,110 @@
+###############################
+# Java & JVM
+###############################
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+hs_err_pid*
+replay_pid*
+
+###############################
+# Build directories
+###############################
+/bin/
+/build/
+/out/
+/target/
+/dist/
+
+###############################
+# Eclipse
+###############################
+.classpath
+.project
+.settings/
+.metadata/
+.recommenders/
+
+###############################
+# IntelliJ IDEA
+###############################
+.idea/
+*.iml
+*.iws
+*.ipr
+/out/
+
+###############################
+# VS Code
+###############################
+.vscode/
+
+###############################
+# Logs & temp files
+###############################
+*.log
+*.tmp
+*.swp
+*.swo
+
+###############################
+# Operating System files
+###############################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+###############################
+# Backup / Reports / Generated
+###############################
+/backups/
+/generated/
+/reports/
+/*.bak
+
+###############################
+# CSV Files (optional)
+# Remove this if you WANT to upload CSV data.
+###############################
+# *.csv
+
+###############################
+# Gradle
+###############################
+.gradle/
+/build/
+
+###############################
+# Maven
+###############################
+/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+###############################
+# Java tooling
+###############################
+*.class
+*.ctxt
+.mtj.tmp/
+
+###############################
+# JetBrains
+###############################
+.idea/
+*.iml
+*.ipr
+*.iws
